@@ -79,3 +79,4 @@ chmod insert_data.sh +x
 chmod +x insert_data.sh
 cat insert_data.sh
 ./insert_data.sh
+./insert_data.sh
